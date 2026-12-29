@@ -1,6 +1,5 @@
 # Zabbix Template for Huawei NCE Monitoring
 ---
-> **📢 If you have any considerations, suggestions, or questions, feel free to contact me! I am available to help.**
 
 > **👤 For detailed instructions on how to create user in the Huawei NCE, please refer to the documentation available in the `users` directory.**
 
@@ -8,6 +7,12 @@
 This template monitors the active alerts in the NCE.
 
 The intention is to capture the current alarms to generate the same view in Zabbix, maintaining the integration flow.
+
+## Verify the first collection
+
+Pick an active alarm in Huawei NCE and note its identifier and timestamp. In Zabbix, check the latest JSON returned by the master item, then compare the discovered alarm with the source. If discovery is empty, check whether the master item returned an empty set or reported a collection error.
+
+Record the NCE and Zabbix versions alongside the result. Remove tokens and network identifiers before sharing an example.
 
 ## Template Contents
 - 4 Macros
